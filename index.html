@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>furniture_store</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./media.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  </head>
+  <body>
+
+     <div id="progress">
+      <div id="progress_bar"></div>
+     </div>
+
+    <main>
+      <section class="block1">
+        <div class="cart__modal">
+          <!-- <div class="cart_container">
+
+            <div class="lftg">
+             <div class="cntr">
+              <img src="./public/img/dd1.png" alt="" class="ww">
+             </div>
+     
+             <div>
+              <p class="txt33">
+                Диван апартековый
+              </p> 
+              
+              <div class="price_txt">
+                94 990 руб
+              </div>
+             </div>
+            </div>
+
+            <div class="rightg">
+              <button class="plus">+</button>
+              <div class="counter" id="counter">0</div>
+              <button class="minus">-</button>
+            </div>
+          </div> -->
+        </div>
+
+      <div class="container">
+       
+        <header>
+
+          <div class="top_header">
+             
+            <div class="left_header">
+
+              <div class="region-block">
+                <p class="txt34">
+                  Ваш регион:
+                </p> <span id="current-region" class="region-value">Москва</span>
+                <span class="arrow">▼</span>
+              
+                <ul id="region-list" class="hidden">
+                  <li data-region="Москва">Москва</li>
+                  <li data-region="Ташкент">Ташкент</li>
+                  <li data-region="Самарканд">Самарканд</li>
+                  <li data-region="Бухара">Бухара</li>
+                </ul>
+              </div>
+
+                <div class="iphone_block">
+                  <img src="" alt="">
+                  <p class="txt1">
+                    +7 (495) 885-45-47
+                  </p>
+                </div>
+            </div>
+
+            <div class="right_header">
+              
+              <ul class="li1">
+                <li class="li1">
+                  <a href="#">
+                    О компании
+                  </a>
+                </li>
+
+                <li class="li1">
+                  <a href="#">
+                    Гарантия и возврат
+                  </a>
+                </li>
+
+
+                <li class="li1">
+                  <a href="#">
+                    Корпоративным клиентам
+                  </a>
+                </li>
+
+
+                <li class="li1">
+                  <a href="#">
+                    Дизайн-решение
+                  </a>
+                </li>
+
+              </ul>
+            </div>
+          </div>
+
+          <div class="bottom_header">
+            <div class="info_hdr">
+
+              <div class="left_header2">
+                 <a href="#">
+                  <img src="./public/img/logo.svg" alt="">
+                 </a>
+              </div>
+
+              <div class="rigth_hdr">
+                 
+                <ul class="ul2">
+                  <li class="li2">
+                   <a href="#">
+                    Каталог
+                   </a>
+                  </li>
+
+                  <li class="li2">
+                    <a href="#">
+                      Магазины
+                    </a>
+                   </li>
+
+
+                   <li class="li2">
+                    <a href="#">
+                      Шоу-рум
+                    </a>
+                   </li>
+
+                   <li class="li2">
+                    <a href="#">
+                      Доставка и оплата
+                    </a>
+                   </li>
+
+                   <li class="li2">
+                    <a href="#">
+                      Дисконт
+                    </a>
+                   </li>
+
+                   
+                   <li class="li2">
+                    <a href="#">
+                      Контакты
+                    </a>
+                   </li>
+
+                </ul>
+              </div>
+            </div>
+
+            <div class="inf_hdr2">
+
+              <div class="left_hdr3">
+
+                <div class="search-wrapper">
+                  <div class="search-box">
+                    <span class="icon">🔍</span>
+                    <input type="text" placeholder="Я хочу купить..." />
+                    <button class="go-btn">
+                      ➤
+                    </button>
+                  </div>
+                
+                  <div class="category-select">
+                    <span id="selected-category">Категория</span>
+                    <span class="arrow">▼</span>
+                
+                    <ul id="category-list" class="hidden">
+                      <li data-cat="Телефоны">Телефоны</li>
+                      <li data-cat="Ноутбуки">Ноутбуки</li>
+                      <li data-cat="Одежда">Одежда</li>
+                      <li data-cat="Игрушки">Игрушки</li>
+                    </ul>
+                  </div>
+                </div>
+                
+              </div>
+
+              <div class="right_hdr3">
+                 <a href="#">
+                  <img src="./public/img/user.svg" alt="">
+                 </a>
+                 
+                 <div class="cartIcon">
+                  <img src="./public/img/shop.svg" alt="">
+                 </div>
+              </div>
+            </div>
+          </div>
+        </header>
+      </div>
+      </section>
+
+      <section class="block2">
+       
+        <div class="container">
+
+          <div class="banner">
+             
+            <div class="block_text">
+              <h1 class="txt2">
+                Скидка 15% <br>
+                 на первую покупку
+              </h1>
+
+              <button class="btn1">
+                <a href="#">Получить!</a>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block3h">
+        <div class="container">
+
+          <div class="special_offers_container">
+            <p class="txt3">
+              Специальные предложения
+            </p>
+
+           <div class="slider-container">
+
+            <div class="nav left">left</div>
+
+            <div class="slider">
+              <div class="slides">
+
+                <div class="slide">
+                <div class="prig">
+                   <p class="txt7">
+                    - 9 000
+                   </p>
+                </div>
+
+                    <div class="top_img">
+                      <img src="./public/img/elm1.svg" alt="">
+                    </div> 
+
+                    <div class="bottom_txt">
+                       
+                      <p class="txt4">
+                        Кресло велюровое <br>
+                         “X-24”
+                      </p>
+
+                      <div class="txt_block">
+                        <p class="txt5">
+                          15 990 руб
+                        </p>
+
+                        <p class="txt6">
+                          24 990 руб
+                        </p>
+                      </div>
+
+                      <button class="btn2">
+                        Купить
+                      </button>
+                    </div>
+                </div>
+
+                <div class="slide">
+                  <div class="prig">
+                    <p class="txt7">
+                     - 9 000
+                    </p>
+                 </div>
+
+                  <div class="top_img">
+                    <img src="./public/img/22.svg" alt="">
+                  </div>
+
+                  <div class="bottom_txt">
+                    <p class="txt8">
+                      Диван тканевый <br>
+                       “Z-44”
+                    </p>
+
+                    <div class="txt_block2">
+                      <p class="txt9">
+                        22 990 руб
+                      </p>
+
+                      <txt class="txt10">
+                        32 990 руб
+                      </txt>
+                    </div>
+
+                    <button class="btn3">
+                      Купить
+                    </button>
+                  </div>
+                </div>
+
+                <div class="slide">
+                  <div class="top_img">
+                    <img src="./public/img/Clock.svg" alt="">
+                  </div>
+
+                  <div class="bottom_txt">
+                     <p class="txt11">
+                      Будильник <br>
+                        “Quartz-23”
+                     </p>
+                  </div>
+
+                  <div class="txt_block3">
+                    <p class="txt12">
+                      1 290 руб
+                    </p>
+
+                    <p class="txt13">
+                      1 890 руб
+                    </p>
+                  </div>
+
+                  <button class="btn4">
+                       Купить           
+                  </button>
+                </div>
+
+                <div class="slide">
+                  <div class="top_img">
+                    <img src="./public/img/Dear 1.svg" alt="">
+                  </div>
+
+                  <div class="bottom_txt">
+
+                    <p class="txt14">
+                      Мини-скульптура <br>
+                       “Oh my deer”
+                    </p>
+
+                    <div class="txt_block4">
+                      <p class="txt15">
+                        690 руб
+                      </p>
+
+                      <p class="txt16">
+                        990 руб
+                      </p>
+                    </div>
+
+                    <button class="btn5">
+                      Купить
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="nav right">right</div>
+           </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block4g">
+
+        <div class="container">
+         
+          <div class="high_rating_container">
+            <p class="txt17">
+              Высокий рейтинг
+            </p>
+
+            <div class="high_rating_grid">
+              <!-- <div class="elm">
+
+                <div class="rety">
+                  <img src="./public/img/star.svg" alt="">
+                  <p class="txt20">
+                    5,0
+                  </p>
+                </div>
+                <div class="tp_imgp">
+                  <img src="./public/img/dd1.png" alt="">
+                </div>
+
+                <div class="btm_txt">
+                 <p class="txt18">
+                  Диван апартековый <br>
+                   “T-75”
+                 </p>
+
+                 <p class="txt19">
+                  94 990 руб
+                 </p>
+
+                 <button class="btn7">
+                 Купить
+                 </button>
+                </div> 
+               </div> -->
+
+              
+            </div>
+
+            <div class="btn_centr">
+              <button class="btn6">
+                Смотреть больше товаров
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block5">
+
+        <div class="container">
+
+          <div class="txt_block5">
+             <h1 class="txt21">
+              Оксфорд 1950
+             </h1>
+
+             <h1 class="txt22">
+              Новая коллекция <br>
+               изысканных кресел 
+             </h1>
+
+             <div class="btn8">
+              <a href="#">
+                Ознакомиться
+              </a>
+             </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block6">
+
+        <div class="container">
+
+          <div class="Top_categories_container">
+
+            <p class="txt23">
+              Топ категории
+            </p>
+
+            <div class="fle_block1">
+              
+              <div class="flex_elm">
+               
+                <div class="ul3">
+                 <li class="li3">
+                  Прямые
+                 </li>
+
+                 <li class="li3">
+                  Угловые
+                 </li>
+
+                 <li class="li3">
+                  Модульные
+                 </li>
+                </div>
+
+
+                <p class="txt24">
+                  Диваны
+                </p>
+
+                <div class="block_img1">
+                  <img src="./public/img/divan.svg" alt="" class="bg">
+                </div>
+
+                <button class="btn9">
+                <a href="#">
+                  В каталог
+                </a>
+
+                <a href="#">
+                  <img src="./public/img/arrow.svg" alt="">
+                </a>
+                </button>
+              </div>
+
+              <div class="flex_elm">
+               
+                <div class="ul3">
+                 <li class="li3">
+                  Мягкие
+                 </li>
+
+                 <li class="li3">
+                  Кресла-кровати
+                 </li>
+                </div>
+
+
+                <p class="txt24">
+                  Кресла
+                </p>
+
+                <div class="block_img1">
+                  <img src="./public/img/armchairs.svg" alt="" class="bg">
+                </div>
+
+                <button class="btn9">
+                <a href="#">
+                  В каталог
+                </a>
+
+                <a href="#">
+                  <img src="./public/img/arrow.svg" alt="">
+                </a>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex_block2">
+               <div class="flex_elm2">
+                <ul class="ul4">
+                 <li class="li4">
+                  Односпальные
+                 </li>
+
+                 <li class="li4">
+                  Двуспальные
+                  </li>
+                </ul>
+
+                <p class="txt25">
+                  Кровати
+                </p>
+
+                <div class="block_img2">
+                  <img src="./public/img/bed.svg" alt="">
+                </div>
+
+                <button class="btn10">
+                 <a href="#">
+                  В каталог
+                 </a>
+
+
+                 <a href="#">
+                  <img src="public/img/arrow.svg" alt="">
+                 </a>
+                </button>
+               </div>
+
+               <div class="flex_elm2">
+                <ul class="ul4">
+                 <li class="li4">
+                  Тумбы
+                 </li>
+
+                 <li class="li4">
+                  Комоды
+                  </li>
+                </ul>
+
+                <p class="txt25">
+                  Тумбы и Комоды
+                </p>
+
+                <div class="block_img2">
+                  <img src="./public/img/dresser.svg" alt="">
+                </div>
+
+                <button class="btn10">
+                 <a href="#">
+                  В каталог
+                 </a>
+
+
+                 <a href="#">
+                  <img src="public/img/arrow.svg" alt="">
+                 </a>
+                </button>
+               </div>
+
+
+               <div class="flex_elm2">
+                <ul class="ul4">
+                 <li class="li4">
+                  Деревянные
+                 </li>
+
+                 <li class="li4">
+                  Металлокаркас
+                  </li>
+                </ul>
+
+                <p class="txt25">
+                  Стулья
+                </p>
+
+                <div class="block_img2">
+                  <img src="./public/img/chair.svg" alt="">
+                </div>
+
+                <button class="btn10">
+                 <a href="#">
+                  В каталог
+                 </a>
+
+
+                 <a href="#">
+                  <img src="public/img/arrow.svg" alt="">
+                 </a>
+                </button>
+               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block7">
+
+      <div class="container">
+
+        <div class="useful_container">
+
+          <p class="txt26">
+          Полезное
+          </p>
+          <div class="card-slider-container">
+
+
+            <button class="card-prev">‹</button>
+
+            <div class="card-slider">
+              <div class="card">
+                <div class="top_img2">
+                  <img src="./public/img/Rectangle 69.svg" alt="">
+                </div>
+
+                <p class="txt27">
+                  И нет сомнений, что сделанные на базе <br>
+                   интернет-аналитики выводы представляют <br>
+                    собой не что иное?
+                </p>
+
+
+                <button class="btn11">
+                  <a href="#">
+                    Читать
+                  </a>
+                </button>
+              </div>
+             
+              <div class="card">
+                <div class="top_img2">
+                  <img src="./public/img/rrr.svg" alt="">
+                </div>
+
+                <p class="txt27">
+                  Как принято считать, некоторые особенности <br>
+                   приносят несомненную пользу обществу?
+                </p>
+
+
+                <button class="btn11">
+                  <a href="#">
+                    Читать
+                  </a>
+                </button>
+              </div>
+              
+              <div class="card">
+                <div class="top_img2">
+                  <img src="./public/img/Rectangle 69.svg" alt="">
+                </div>
+
+                <p class="txt27">
+                  И нет сомнений, что сделанные на базе <br>
+                   интернет-аналитики выводы представляют <br>
+                    собой не что иное?
+                </p>
+
+
+                <button class="btn11">
+                  <a href="#">
+                    Читать
+                  </a>
+                </button>
+              </div>
+
+              <div class="card">
+                <div class="top_img2">
+                  <img src="./public/img/Rectangle 69.svg" alt="">
+                </div>
+
+                <p class="txt27">
+                  И нет сомнений, что сделанные на базе <br>
+                   интернет-аналитики выводы представляют <br>
+                    собой не что иное?
+                </p>
+
+
+                <button class="btn11">
+                  <a href="#">
+                    Читать
+                  </a>
+                </button>
+              </div>
+
+              <div class="card">
+                <div class="top_img2">
+                  <img src="./public/img/Rectangle 69.svg" alt="">
+                </div>
+
+                <p class="txt27">
+                  И нет сомнений, что сделанные на базе <br>
+                   интернет-аналитики выводы представляют <br>
+                    собой не что иное?
+                </p>
+
+
+                <button class="btn11">
+                  <a href="#">
+                    Читать
+                  </a>
+                </button>
+              </div>
+            </div>
+
+            <button class="card-next">›</button>
+          </div>
+        </div>
+
+      </div>
+      </section>
+
+      <section class="block8">
+
+        <div class="container">
+
+          <form>
+            <div class="form_container">
+
+              <div class="txt_block6">
+               <p class="txt28">
+                Мы всегда вам рады!
+               </p>
+               
+               <p class="txt29">
+                Безусловно, новая модель организационной деятельности в значительной <br>
+                 степени 
+                 обусловливает важность распределения внутренних резервов и ресурсов.
+               </p>
+              
+                <div class="input_block">
+                    <input type="text" class="inp1t" placeholder="Как вас зовут?">
+                    <input type="tel" class="inp1t" placeholder="Ваш телефон">
+                    <input type="email" class="inp1t" placeholder="Ваш e-mail">
+                </div>
+
+                <button class="btn12">
+                Отправить
+                </button>
+
+                <div class="us_block">
+                  <input type="checkbox" class="ch">
+
+                   <p class="txt30">
+                    Принимаю <a href="#" class="a1">пользовательское соглашение</a>
+                   </p>
+                </div>
+              </div>
+  
+              <div class="right_img1">
+                <img src="./public/img/img.svg" alt="" class="j">
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="block9">
+      
+        <div class="container">
+          <div class="footer_container">
+            <footer>
+
+               <div class="block_ftr">
+ 
+                <div class="footer_left">
+                  <a href="#" class="logo2">
+                    <img src="./public/img/logo2.svg" alt="">
+                  </a>
+
+                  <div class="app_block">
+                   <a href="#">
+                    <img src="./public/img/fb.svg" alt="">
+                   </a>
+                   <a href="#">
+                    <img src="./public/img/fb.svg" alt="">
+                   </a>
+                   <a href="#">
+                    <img src="./public/img/fb.svg" alt="">
+                   </a>
+                  </div>
+                </div>
+
+                <div class="footer_right">
+                   
+                  <div class="mnu_block">
+                    <p class="txt32">
+                      О нас
+                    </p>
+
+                    <ul class="ul5">
+                      <li class="li5">
+                        <a href="">
+                          О компании
+                        </a>
+                      </li>
+                      <li class="li5">
+                        <a href="">
+                          Бло
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="mnu_block">
+                    <p class="txt32">
+                      Услуги
+                    </p>
+
+                    <ul class="ul5">
+                      <li class="li5">
+                        <a href="">
+                          Доставка
+                        </a>
+                      </li>
+                      <li class="li5">
+                        <a href="">
+                        Рассрочка и кредит
+                        </a>
+                      </li>
+
+                      <li class="li5">
+                        <a href="#">
+                          Сборка и установка
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+
+                  <div class="mnu_block">
+                    <p class="txt32">
+                      Связь с нами
+                    </p>
+
+                    <ul class="ul5">
+                      <li class="li5">
+                        <a href="">
+                          Обратная Связь
+                        </a>
+                      </li>
+                      <li class="li5">
+                        <a href="">
+                        Контакты
+                        </a>
+                      </li>
+
+                    </ul>
+                  </div>
+
+                  <div class="mnu_block">
+                    <p class="txt32">
+                      Сотдрудничество
+                    </p>
+
+                    <ul class="ul5">
+                      <li class="li5">
+                        <a href="">
+                          Поставщикам
+                        </a>
+                      </li>
+                      <li class="li5">
+                        <a href="">
+                        Оптовикам
+                        </a>
+                      </li>
+
+                      <li class="li5">
+                        <a href="#">
+                          Карьера
+                        </a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+               </div>
+            </footer>
+            
+            <p class="txt31">
+              SDP® 2011-2021
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- <script type="module" src="./src/main.js"></script> -->
+    <script type="module" src="./test.js"></script>
+  </body>
+</html>
